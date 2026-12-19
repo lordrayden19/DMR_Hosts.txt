@@ -1,0 +1,9 @@
+# Nama	DMR-ID	IP/Hostname	Password	Port
+KRAP_DMR  0000  103.174.114.231  passw0rd  62030
+BNPB  0000  103.174.114.98  passw0rd  62030
+HB_TOMBOLPTT  0000  dmr.tombolptt.my.id  48cd3f9h  62031
+IP_TOMBOLPTT  0000  203.175.11.129  48cd3f9h  62031
+HB_K2PI_SIMP  0000  k2pi.org  zjoezha  62030
+HB_DMRID_SIMP  0000  dmrid.org  zjoezha  62030
+BRIDI  0000  bridi.my.id zjoezha19@# 62031
+#edited by Dian Hermawan
